@@ -26,7 +26,6 @@
 		<MoreSpecificReturnType errorLevel="error"/>
 		<UndefinedClass>
 			<errorLevel type="suppress">
-				<referencedClass name="OCA\GroupFolders\Mount\GroupFolderStorage" />
 				<referencedClass name="OCA\GroupFolders\Mount\GroupMountPoint" />
 				<referencedClass name="OCA\WorkflowEngine\Entity\File" />
 			</errorLevel>
@@ -34,5 +33,6 @@
 	</issueHandlers>
 	<stubs>
 		<file name="tests/stubs/oc_hooks_emitter.php" />
+		<file name="tests/stubs/oca_groupfolders.php" />
 	</stubs>
 </psalm>
