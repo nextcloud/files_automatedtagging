@@ -3,10 +3,8 @@
 		"cs:check": "php-cs-fixer fix --dry-run --diff",
 		"cs:fix": "php-cs-fixer fix",
 		"lint": "find . -name \\*.php -not -path './vendor/*' -not -path './vendor-bin/*' -not -path './build/*' -print0 | xargs -0 -n200 php -l",
-		"psalm": "psalm --threads=1",
-		"psalm:dev": "psalm --no-cache --threads=$(nproc)",
+		"psalm": "psalm --no-cache",
 		"psalm:update-baseline": "psalm --threads=1 --update-baseline",
-		"psalm:clear": "psalm --clear-cache && psalm --clear-global-cache",
 		"test:unit": "vendor/bin/phpunit -c tests/phpunit.xml --color",
 		"post-install-cmd": [
 			"@composer bin all install --ansi"
