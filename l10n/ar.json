@@ -6,6 +6,7 @@
     "File is changed" : "الملف تغيّر",
     "Automatically tag files based on factors such as filetype, user group memberships, time and more." : "وضع الوسوم على الملفات تلقائيّاً بناءً على نوع الملف ، و عضوية المُستخدِم في المجموعة، و الوقت، وغير ",
     "Each rule group consists of one or more rules. A request matches a group if all rules evaluate to true. On uploading a file all defined groups are evaluated and when matching, the given collaborative tags are assigned to the file." : "تتكون كل مجموعة قواعد من قاعدة واحدة أو أكثر. يطابق الطلب مجموعة إذا تم تقييم جميع القواعد على أنها صحيحة. عند تحميل ملف، يتم تقييم جميع المجموعات المحددة، وعند المطابقة، يتم تعيين العلامات التعاونية المحددة للملف.",
+    "Automated file tagging" : "الوسم التلقائي للملفات",
     "Automatically assign collaborative tags to files based on conditions" : "وضع الوسوم التعاونية على الملفات تلقائيّاً بحسب الشروط",
     "Tag a file" : "وضع وسم على ملف",
     "Files automated tagging" : "وضع الوسوم تلقائيّاً على الملفات",
