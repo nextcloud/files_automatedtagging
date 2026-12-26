@@ -24,7 +24,7 @@
     "extends @nextcloud/browserslist-config"
   ],
   "dependencies": {
-    "@nextcloud/l10n": "^3.4.1",
+    "@nextcloud/l10n": "^3.5.0",
     "@nextcloud/vue": "^9.15.0",
     "vue": "^3.5.47"
   },
