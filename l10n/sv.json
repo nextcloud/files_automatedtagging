@@ -4,7 +4,7 @@
     "Automated tagging" : "Automatisk taggning",
     "Automated tagging of files" : "Automatisk taggning av filer",
     "File is changed" : "Filen har ändrats",
-    "Automatically tag files based on factors such as filetype, user group memberships, time and more." : "Tagga filer automatiskt utifrån faktorer som filtyp, användargrupptillhörighet, tidpunkt med mera.",
+    "Automatically tag files based on factors such as filetype, user group memberships, time and more." : "Tagga filer automatiskt utifrån faktorer som filtyp, grupptillhörighet, tidpunkt med mera.",
     "Each rule group consists of one or more rules. A request matches a group if all rules evaluate to true. On uploading a file all defined groups are evaluated and when matching, the given collaborative tags are assigned to the file." : "Varje regelgrupp består av en eller flera regler. En begäran matchar en grupp om alla regler utvärderas till sant. Vid uppladdning av en fil så blir alla definierade grupper utvärderade och när de matchar så läggs taggarna till på filen.",
     "Automated file tagging" : "Automatisk filtaggning",
     "Automatically assign collaborative tags to files based on conditions" : "Tilldela automatiskt samarbetstaggar till filer utifrån villkor",
