@@ -63,6 +63,7 @@ appstore: clean build
 	--exclude=/.php-cs-fixer.cache \
 	--exclude=/.php-cs-fixer.dist.php \
 	--exclude=/psalm.xml \
+	--exclude=/rector.php \
 	--exclude=/stylelint.config.js \
 	--exclude=/translationfiles \
 	--exclude=/.tx \

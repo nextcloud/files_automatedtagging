@@ -69,7 +69,7 @@ class Operation implements ISpecificOperation, IComplexOperation {
 		foreach ($matches as $match) {
 			try {
 				$this->objectMapper->assignTags((string)$fileId, 'files', explode(',', $match['operation']));
-			} catch (TagNotFoundException $e) {
+			} catch (TagNotFoundException) {
 				$msg = sprintf('The tag to assign (ID %s) cannot be found anymore. The related rule is %s.',
 					$match['operation'],
 					$match['scope_type'] === 0 ? 'global' : 'owned by ' . $match['scope_actor_id']
@@ -120,10 +120,10 @@ class Operation implements ISpecificOperation, IComplexOperation {
 
 			// $file can be "__groupfolders/$id" or a relative path inside it
 			// We do not (re-)tag the roots of groupfolders, but every path inside we do
-			return strpos($file, '__groupfolders') !== 0;
+			return !str_starts_with($file, '__groupfolders');
 		}
 
-		if (!$storage->isLocal() || strpos($storage->getId(), 'local::') === 0) {
+		if (!$storage->isLocal() || str_starts_with($storage->getId(), 'local::')) {
 			$mountPoints = $this->mountManager->findByStorageId($storage->getId());
 			if ($mountPoints !== []) {
 				if ($mountPoints[0]->getMountType() === 'external') {

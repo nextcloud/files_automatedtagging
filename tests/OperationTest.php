@@ -112,7 +112,7 @@ class OperationTest extends TestCase {
 	 */
 	#[DataProvider(methodName: 'dataCheckOperations')]
 	public function testCheckOperations(int $fileId, string $file, array $matches, array $expected): void {
-		$storage = $this->createMock(IStorage::class);
+		$storage = $this->createStub(IStorage::class);
 
 		$this->ruleMatcher->expects($this->once())
 			->method('setFileInfo')
@@ -126,7 +126,7 @@ class OperationTest extends TestCase {
 			->method('getFlows')
 			->with(false)
 			->willReturn($matches);
-		$node = $this->createMock(File::class);
+		$node = $this->createStub(File::class);
 		$this->rootFolder->expects($this->once())
 			->method('getFirstNodeById')
 			->with($fileId)
@@ -140,7 +140,7 @@ class OperationTest extends TestCase {
 		$i = 0;
 		$this->objectMapper->expects($this->exactly(count($withConsecutive)))
 			->method('assignTags')
-			->willReturnCallback(function () use ($withConsecutive, &$i) {
+			->willReturnCallback(function () use ($withConsecutive, &$i): void {
 				$this->assertArrayHasKey($i, $withConsecutive);
 				$this->assertSame($withConsecutive[$i], func_get_args());
 				$i++;

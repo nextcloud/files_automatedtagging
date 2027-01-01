@@ -5,6 +5,8 @@
 		"lint": "find . -name \\*.php -not -path './vendor/*' -not -path './vendor-bin/*' -not -path './build/*' -print0 | xargs -0 -n200 php -l",
 		"psalm": "psalm --no-cache",
 		"psalm:update-baseline": "psalm --threads=1 --update-baseline",
+		"rector:check": "rector --dry-run",
+		"rector": "rector && php-cs-fixer fix",
 		"test:unit": "vendor/bin/phpunit -c tests/phpunit.xml --color",
 		"post-install-cmd": [
 			"@composer bin all install --ansi"
