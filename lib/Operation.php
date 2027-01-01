@@ -159,7 +159,7 @@ class Operation implements ISpecificOperation, IComplexOperation {
 			// the root folder only contains appdata and home mounts
 			// anything in a non homestorage and not in the appdata folder
 			// should be a mounted folder
-			return ($folder !== $this->getAppDataFolderName() && substr_count($subPath, '/') >= 1)
+			return ($folder !== $this->getAppDataFolderName() && substr_count($subPath ?? '', '/') >= 1)
 				// also match group folder root creation
 				|| ($folder === '__groupfolders' && is_numeric($subPath));
 		}
